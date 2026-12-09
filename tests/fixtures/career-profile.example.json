@@ -1,0 +1,70 @@
+{
+  "localContact": {
+    "name": "Morgan Example",
+    "email": "morgan@example.test"
+  },
+  "skills": [
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "aliases": ["Tailwind"]
+    }
+  ],
+  "roles": [
+    {
+      "id": "frontend-engineer",
+      "title": "Frontend Engineer",
+      "organization": "Example Studio",
+      "startDate": "2023-01",
+      "endDate": "2025-02",
+      "facts": [
+        { "id": "frontend-scope", "text": "Built and maintained customer-facing interfaces." }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "customer-portal",
+      "title": "Customer portal",
+      "roleIds": ["frontend-engineer"],
+      "skillIds": ["tailwind-css"],
+      "facts": [
+        {
+          "id": "customer-portal-interface",
+          "text": "Built responsive portal pages using Tailwind CSS.",
+          "shortText": "Built responsive Tailwind CSS pages.",
+          "kind": "delivery",
+          "skillIds": ["tailwind-css"]
+        }
+      ]
+    },
+    {
+      "id": "independent-checklist",
+      "title": "Design review checklist",
+      "endDate": "2025",
+      "facts": [
+        { "id": "review-checklist", "text": "Published a checklist for accessible interfaces." }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "information-systems-degree",
+      "title": "Bachelor of Information Systems",
+      "institution": "Example State College",
+      "endDate": "2022",
+      "status": "completed"
+    }
+  ],
+  "training": [
+    {
+      "id": "responsive-design-workshop",
+      "title": "Responsive Design Workshop",
+      "status": "completed",
+      "skillIds": ["tailwind-css"],
+      "facts": [
+        { "id": "responsive-training", "text": "Practiced component layout with Tailwind CSS.", "kind": "training" }
+      ]
+    }
+  ]
+}
