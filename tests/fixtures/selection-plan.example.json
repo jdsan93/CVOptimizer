@@ -1,0 +1,28 @@
+{
+  "ratings": [
+    { "id": "tailwind-css", "relevance": 2, "postingEvidence": "design systems", "evidenceIds": ["customer-portal-interface"] },
+    { "id": "frontend-engineer", "relevance": 3, "postingEvidence": "Frontend engineer", "evidenceIds": ["frontend-scope"] },
+    { "id": "customer-portal", "relevance": 2, "postingEvidence": "interfaces", "evidenceIds": ["customer-portal-interface"] },
+    { "id": "independent-checklist", "relevance": 1, "postingEvidence": "accessible interfaces", "evidenceIds": ["review-checklist"] },
+    { "id": "information-systems-degree", "relevance": 0 },
+    { "id": "responsive-design-workshop", "relevance": 1, "postingEvidence": "interfaces", "evidenceIds": ["responsive-training"] }
+  ],
+  "selection": [
+    { "sourceId": "frontend-scope", "section": "profile", "relevance": 3, "priority": 0 },
+    { "sourceId": "tailwind-css", "section": "expertise", "relevance": 2, "priority": 1 },
+    { "sourceId": "customer-portal-interface", "section": "experience", "relevance": 2, "priority": 2 },
+    { "sourceId": "information-systems-degree", "section": "education", "relevance": 0, "priority": 3 }
+  ],
+  "postingAssessment": { "allSubstantiveTextIsSpanish": false },
+  "wording": {
+    "language": "en",
+    "items": [
+      { "sourceId": "frontend-scope", "field": "fact", "text": "Built and maintained customer-facing interfaces." },
+      { "sourceId": "tailwind-css", "field": "skillLabel", "sourceLabel": "Tailwind CSS", "text": "Tailwind CSS" },
+      { "sourceId": "frontend-engineer", "field": "title", "text": "Frontend Engineer" },
+      { "sourceId": "customer-portal-interface", "field": "fact", "text": "Built responsive portal pages using Tailwind CSS." },
+      { "sourceId": "customer-portal-interface", "field": "shortFact", "text": "Built responsive Tailwind CSS pages." },
+      { "sourceId": "information-systems-degree", "field": "title", "text": "Bachelor of Information Systems" }
+    ]
+  }
+}
