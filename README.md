@@ -2,6 +2,12 @@
 
 CVOptimizer is a command-line tool that tailors a résumé to a job posting. It uses one model request to select relevant evidence from your career profile, then generates a PDF locally with selectable text. It aims for one page and uses up to two when the relevant evidence needs more room.
 
+## Support CVOptimizer
+
+If CVOptimizer helped with your job search, you can [leave a one-time tip on Ko-fi](https://ko-fi.com/jdash42).
+
+**En Colombia 🇨🇴** · Abre Bre-B en tu app bancaria y pega esta llave para enviar un aporte a Davivienda: `jdsan93@hotmail.com`.
+
 ## Requirements
 
 - Node.js **22.18.0 or newer** and npm. Install Node.js for your operating system and processor. [Node.js downloads](https://nodejs.org/en/download)
